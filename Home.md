@@ -11,7 +11,7 @@
 - [스프린트 2 문서](https://github.com/user-attachments/files/18286218/SWPP_team13_sprint2.pdf) (2024.11.06 ~ 2024.11.20)
 - [스프린트 3 문서](https://github.com/user-attachments/files/18286220/SWPP_team13_sprint3.pdf) (2024.11.20 ~ 2024.12.04)
 - [스프린트 4 문서](https://github.com/user-attachments/files/18286221/SWPP_team13_sprint4.pdf) (2024.12.04 ~ 2024.12.21)
-- [스프린트 통합 문서](https://github.com/user-attachments/files/18286230/default.pdf)
+- [최종 통합 문서](https://github.com/user-attachments/files/18286230/default.pdf)
 
 ## 👨🏻‍🏫 Presentation
 - 중간 발표 (2024.10.23)
