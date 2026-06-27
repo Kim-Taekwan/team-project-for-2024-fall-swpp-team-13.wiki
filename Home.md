@@ -1,10 +1,5 @@
 # 🐭 흑백쥐방장 Wiki 🐭
 
-## 📊 Project Management
-
-- [Project Schedule](https://docs.google.com/spreadsheets/d/1wMjAMhkfphpC1RcJoicIa2t69O638xmYBOyamkfFeDQ/edit?gid=1932860782#gid=1932860782)
-- [프로젝트 노션](https://www.notion.so/118bc63521e08094ac9ac295e811ad4b?v=118bc63521e081d5b08a000c5c1f88fd)
-
 ## 📄 Documents
 - [개발 계획서](https://github.com/user-attachments/files/18286211/default.pdf)
 - [스프린트 1 문서](https://github.com/user-attachments/files/18286217/SWPP_team13_sprint1.pdf) (2024.10.23 ~ 2024.11.06)
