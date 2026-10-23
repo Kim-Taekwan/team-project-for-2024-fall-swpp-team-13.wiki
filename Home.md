@@ -1,5 +1,5 @@
 # 🐭 흑백쥐방장 Wiki 🐭
-
+- [스프린트 별 진행사항 (김태관)](https://github.com/user-attachments/files/33851375/default.xlsx)
 ## 📄 Documents
 - [개발 계획서](https://github.com/user-attachments/files/18286211/default.pdf)
 - [스프린트 1 문서](https://github.com/user-attachments/files/18286217/SWPP_team13_sprint1.pdf) (2024.10.23 ~ 2024.11.06)
